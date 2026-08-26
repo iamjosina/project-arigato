@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#080a0f;--panel:#111722;--panel2:#0d121b;--text:#f4f1e8;--muted:#8992a0;--green:#7cff9b;--pink:#ff5db1;--blue:#55b7ff;--yellow:#ffe56b;--red:#ff6b6b;--line:#273141}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Space Grotesk",sans-serif}button,input{font:inherit}.hidden{display:none!important}.mono{font-family:monospace;font-size:12px}.green{color:var(--green)}
+body.rainbow{--green:#72f7ff;--pink:#ff5de0;--blue:#8b6bff;--yellow:#ffe66d;background:#0b0710}.rainbow .pixel-btn,.rainbow .item{animation:rainbowBorder 2s linear infinite}@keyframes rainbowBorder{0%{border-color:#ff5db1}25%{border-color:#ffe56b}50%{border-color:#7cff9b}75%{border-color:#55b7ff}100%{border-color:#ff5db1}}
+.boot{position:fixed;inset:0;z-index:100;background:#050607;display:grid;place-items:center;padding:20px}.boot-box{width:min(850px,100%);border:4px solid #1b1f27;box-shadow:10px 10px 0 #000}.boot-title{font-family:"Press Start 2P";font-size:11px;padding:14px;background:#1d56a5;color:#fff}.boot-screen{padding:28px;background:#071009;color:#72ff90}.boot-screen pre{font:7px monospace;overflow:hidden}.boot-line{font:12px monospace}.boot-line span{float:right}.boot-screen button{margin-top:20px;padding:15px 20px;background:#72ff90;border:0;color:#071009;font-family:"Press Start 2P";font-size:10px;cursor:pointer;box-shadow:5px 5px 0 #1d5c30}.boot-screen button:active{transform:translate(4px,4px);box-shadow:1px 1px 0 #1d5c30}
+.modal{position:fixed;inset:0;z-index:90;background:#000b;display:grid;place-items:center;padding:20px}.xp-window{width:min(600px,100%);background:#e9eff7;color:#18212d;border:3px solid #1955a5;box-shadow:12px 12px 0 #000}.xp-title{padding:8px 10px;background:linear-gradient(#63a4f4,#1655a8);color:#fff;font:700 12px Arial;display:flex;justify-content:space-between}.xp-body{padding:35px;text-align:center}.xp-icon{font-size:50px;color:#f5a623}.xp-body h2{font-family:"Press Start 2P";font-size:22px}.xp-body p{color:#536171}.xp-body label{display:block;text-align:left;max-width:450px;margin:25px auto 6px;font:11px monospace}.login-row{display:flex;max-width:450px;margin:auto}.login-row input{flex:1;padding:13px;border:1px solid #8b98a8}.login-row button{padding:13px 25px;background:#397fd1;color:#fff;border:0;cursor:pointer}.xp-body small{display:block;color:#c33;margin:10px}.text-btn{border:0;background:none;text-decoration:underline;cursor:pointer}.hint{min-height:18px;color:#52606b;font-size:12px;margin-top:8px}
+
+.topbar{position:sticky;top:0;z-index:20;background:#080a0fee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:30px;padding:15px 6vw;font:10px "Press Start 2P";color:var(--green)}.topbar nav{display:flex;gap:18px;flex:1;justify-content:center}.topbar a{color:#b7c0ca;text-decoration:none}.topbar a:hover{color:var(--pink)}.status{color:var(--green);font-size:8px}
+.pixel-grid{background-image:linear-gradient(#ffffff05 1px,transparent 1px),linear-gradient(90deg,#ffffff05 1px,transparent 1px);background-size:28px 28px}
+.hero{min-height:calc(100vh - 50px);display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:60px;padding:8vw}.quest-tag,.section-head span,.mini-title,.rarity{font:10px "Press Start 2P";color:var(--green)}.hero h1{font:clamp(44px,8vw,105px)/.95 "Press Start 2P";margin:25px 0;letter-spacing:-4px}.hero h1 span{color:var(--pink)}.flicker{animation:flicker 1.5s infinite}@keyframes flicker{50%{opacity:.2}}.hero p{max-width:650px;color:var(--muted);font-size:18px;line-height:1.7}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.pixel-btn{padding:15px 18px;border:2px solid var(--pink);background:var(--pink);color:#170a12;font:10px "Press Start 2P";cursor:pointer;box-shadow:6px 6px 0 #4b1537}.pixel-btn.ghost{background:transparent;color:var(--green);border-color:var(--green);box-shadow:6px 6px 0 #123e20}.pixel-btn:active{transform:translate(5px,5px);box-shadow:1px 1px 0 #000}
+.hero-card{justify-self:center}.pixel-frame{padding:8px;background:var(--blue);box-shadow:12px 12px 0 #243a54;image-rendering:pixelated}.pixel-frame img{display:block;width:min(330px,65vw);aspect-ratio:1;object-fit:cover;image-rendering:auto;filter:saturate(1.08)}.sprite-label{margin-top:20px;border:1px solid var(--line);padding:15px;background:#0e131b;display:flex;flex-direction:column;gap:8px;font:10px monospace}.sprite-label b{color:var(--yellow)}
+
+.section{padding:100px 8vw;border-top:1px solid var(--line)}.dark{background:#06080c}.section-head h2{font:clamp(25px,4vw,50px) "Press Start 2P";margin:22px 0 45px}.character-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:18px}.character-card,.class-card{border:1px solid var(--line);background:var(--panel);padding:20px}.character-card{display:grid;grid-template-columns:240px 1fr;gap:25px}.character-card>img{width:100%;height:300px;object-fit:cover;image-rendering:auto}.character-info h3{font:30px "Press Start 2P";margin:15px 0}.character-info p,.class-card p{color:var(--muted);line-height:1.7}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:25px}.stats div{border:1px solid var(--line);padding:12px}.stats span{display:block;color:var(--muted);font:9px monospace}.stats b{font:18px "Press Start 2P";color:var(--green)}.class-card h3{font:24px "Press Start 2P"}.xp-bar{height:14px;background:#07090d;border:1px solid var(--line);margin-top:30px}.xp-bar span{display:block;width:92%;height:100%;background:linear-gradient(90deg,var(--green),var(--blue))}
+.inventory{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.item{min-height:180px;border:1px solid var(--line);padding:22px;background:var(--panel2);position:relative}.item:before{content:"";position:absolute;inset:0;border-top:3px solid var(--blue);pointer-events:none}.item.legendary:before{border-color:var(--yellow)}.item.epic:before{border-color:var(--pink)}.item.boss:before{border-color:var(--red)}.item-icon{font-size:35px;display:block;margin-bottom:25px}.item h3{font:14px "Press Start 2P";margin:0 0 12px}.item small{color:var(--muted);font:9px monospace}
+.quest-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}.quest-path{display:flex;align-items:center;justify-content:center;gap:12px}.node{border:2px solid var(--line);padding:18px;text-align:center;min-width:120px;background:var(--panel)}.node span{display:block;font:18px "Press Start 2P";color:var(--muted);margin-bottom:12px}.node b{font:10px "Press Start 2P"}.node small{display:block;color:var(--muted);margin-top:10px;font-size:10px}.node.done{border-color:var(--green)}.node.done span{color:var(--green)}.node.active{border-color:var(--pink);box-shadow:0 0 25px #ff5db122}.line{height:3px;width:35px;background:var(--green)}.love-note{border-left:3px solid var(--pink);padding-left:30px}.love-note h3{font:23px "Press Start 2P";line-height:1.5}.love-note p{color:var(--muted);line-height:1.8}.quote{color:#fff!important}.nicknames{display:inline-block;margin-top:15px;padding:10px;border:1px solid var(--pink);font:9px "Press Start 2P";color:var(--pink)}
+.sidequests{display:flex;flex-wrap:wrap;gap:10px}.sidequests button{padding:16px;background:var(--panel);color:#fff;border:1px solid var(--line);cursor:pointer;font:10px "Press Start 2P"}.sidequests button:hover{border-color:var(--yellow);color:var(--yellow)}.inside-output{margin:25px 0;min-height:50px;border:1px dashed #364052;padding:18px;color:var(--green);font:11px monospace}.mini-game{margin-top:70px;border:1px solid var(--line);padding:30px;background:#0b0f16}.mini-game h3{font:20px "Press Start 2P";line-height:1.5}.q{display:none;margin-top:30px}.q.active{display:block}.q button{padding:13px;margin:4px;background:#0d121b;border:1px solid var(--line);color:#fff;cursor:pointer}.q button:hover{border-color:var(--green)}.q button.correct{border-color:var(--green);color:var(--green)}.q button.wrong{border-color:var(--pink);color:var(--pink)}#quizResult{margin-top:20px;color:var(--green);font:12px "Press Start 2P";line-height:1.8}
+.terminal{max-width:900px;background:#020403;border:1px solid #1e3525;box-shadow:8px 8px 0 #000;padding:20px;font:12px monospace;color:#71ff8e}.terminal-top{padding-bottom:14px;border-bottom:1px solid #1e3525;color:#748079}.terminal-row{display:flex}.terminal input{flex:1;background:#071008;border:1px solid #1e3525;color:#fff;padding:13px}.terminal button{background:var(--green);border:0;padding:13px 20px;cursor:pointer}.cat-secret{margin-top:50px;border:2px solid var(--yellow);padding:22px;background:#0e1010}.secret-stamp{font:11px "Press Start 2P";color:var(--yellow);margin-bottom:25px}.cat-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:25px}.memory-photo{width:100%;display:block}.memory-copy{padding:10px}.cat-sprite{width:110px;height:110px;image-rendering:pixelated;object-fit:cover;border:4px solid var(--blue)}.memory-copy h3{font:18px "Press Start 2P";line-height:1.6}.memory-copy p{color:var(--muted);line-height:1.7}.cat-laptop{margin-top:25px;border-top:1px solid var(--line);padding-top:25px;display:flex;gap:20px;align-items:center}.cat-laptop img{width:150px;height:150px;object-fit:cover;image-rendering:auto}.cat-laptop b{font:14px "Press Start 2P";color:var(--green)}footer{padding:30px 8vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#65707d;font:9px "Press Start 2P"}
+@media(max-width:900px){.topbar nav{display:none}.hero,.character-grid,.quest-box,.cat-layout{grid-template-columns:1fr}.hero{padding:70px 6vw}.section{padding:80px 6vw}.inventory{grid-template-columns:1fr 1fr}.character-card{grid-template-columns:1fr}.character-card>img{height:auto;max-height:420px}.quest-path{flex-wrap:wrap}.line{width:20px}.hero h1{font-size:40px}}
+@media(max-width:520px){.inventory{grid-template-columns:1fr}.topbar{padding:12px 5vw}.hero h1{font-size:31px;letter-spacing:-2px}.section-head h2{font-size:24px}.xp-body{padding:24px}.login-row{flex-direction:column;gap:8px}.login-row button{width:100%}.cat-laptop{flex-direction:column;align-items:flex-start}footer{flex-direction:column;gap:15px}}
+
+.pink-text{color:var(--pink)}
+.tiny-clue{margin-top:14px;color:#697787;font-size:11px}
+.dating-card{margin-top:20px;border:1px dashed var(--blue);padding:15px;background:#0b1018;display:flex;flex-direction:column;gap:8px;font:10px monospace;color:var(--muted)}
+.dating-card span{color:var(--blue);font-size:9px}
+.dating-card b{color:#f4f1e8}
+
+.inventory-intro{margin:-25px 0 30px}
+.morocco-section{background:linear-gradient(135deg,#0c1118,#10141c)}
+.morocco-card{display:grid;grid-template-columns:.45fr 1fr;gap:35px;border:1px solid var(--line);background:var(--panel);padding:30px;align-items:center}
+.morocco-map{min-height:220px;display:grid;place-items:center;background:#0a0e14;border:1px dashed #3b4655;font-size:90px;position:relative}
+.morocco-map span{position:absolute;bottom:18px;font:14px "Press Start 2P";color:var(--green)}
+.morocco-card h3{font:24px "Press Start 2P";line-height:1.5}
+.morocco-card p{color:var(--muted);line-height:1.7}
+.food-item{display:flex;align-items:center;gap:14px;border:1px solid var(--yellow);padding:16px;margin:25px 0;background:#11100b}
+.food-item:first-letter{font-size:25px}
+.food-item b{font:12px "Press Start 2P";color:var(--yellow)}
+.food-item small{margin-left:auto;color:var(--muted);font:9px monospace}
+.redacted{color:var(--red);font-family:monospace}
+@media(max-width:700px){.morocco-card{grid-template-columns:1fr}.food-item{align-items:flex-start;flex-wrap:wrap}.food-item small{width:100%;margin-left:0}}
+
+.achievements-section{background:#0a0d13}
+.achievements-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}
+.achievement{display:flex;gap:18px;align-items:center;border:1px solid var(--line);background:var(--panel);padding:18px;transition:.2s}
+.achievement:hover{transform:translateY(-3px);border-color:var(--yellow);box-shadow:6px 6px 0 #000}
+.achievement-icon{font-size:35px;min-width:48px;text-align:center}
+.achievement h3{font:11px "Press Start 2P";margin:0 0 10px}
+.achievement p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 9px}
+.achievement small{font:8px monospace;color:var(--green)}
+.hidden-ach{opacity:.38;filter:grayscale(1);cursor:help}
+.hidden-ach.unlocked{opacity:1;filter:none;border-color:var(--yellow)}
+.achievement-counter{margin-top:22px;color:var(--yellow);font:10px "Press Start 2P"}
+.easter-section{background:#05070a}
+.easter-grid{display:flex;flex-wrap:wrap;gap:12px}
+.easter-grid button{padding:16px;background:#0d121b;border:1px solid var(--line);color:#fff;cursor:pointer;font:9px "Press Start 2P"}
+.easter-grid button:hover{border-color:var(--pink);color:var(--pink)}
+.easter-output{margin-top:25px;border:1px dashed #364052;min-height:55px;padding:18px;color:var(--green);font:11px monospace;line-height:1.7}
+.final-section{background:linear-gradient(135deg,#0d1119,#120b15);text-align:center}
+.final-card{max-width:850px;margin:auto;border:1px solid var(--pink);padding:55px 35px;box-shadow:10px 10px 0 #000}
+.final-card h2{font:clamp(26px,5vw,50px) "Press Start 2P";color:var(--pink);line-height:1.5}
+.personal-placeholder{margin:30px auto 0;max-width:600px;border:1px dashed var(--green);padding:25px;background:#071008}
+.personal-placeholder span{font:9px "Press Start 2P";color:var(--green)}
+.personal-placeholder p{font:12px monospace;color:#fff}
+@media(max-width:700px){.achievements-grid{grid-template-columns:1fr}.achievement{align-items:flex-start}}
+
+body.xp-mode{background:#008080;font-family:Arial,sans-serif}
+body.xp-mode .section,body.xp-mode .dark{background:#008080}
+body.xp-mode .topbar{background:#0b4da2;border-color:#fff}
+body.xp-mode .section-head h2{font-family:Arial;font-weight:900}
+body.xp-mode .item,body.xp-mode .achievement,body.xp-mode .class-card,body.xp-mode .character-card{background:#d9e8f7;color:#111;border:3px outset #eee}
+
+.personal-message{margin:35px auto 0;max-width:700px;border:1px solid var(--pink);background:#080b11;text-align:left;box-shadow:8px 8px 0 #000}
+.message-file{display:block;padding:12px 16px;border-bottom:1px solid #343b49;background:#111722;color:var(--green);font:9px monospace}
+.message-text{padding:30px 35px;color:#f4f1e8;font-family:Georgia,serif;font-size:18px;line-height:1.8}
+.message-text p{margin:0 0 18px}
+.message-text p:first-child{font-size:24px;color:var(--pink);font-weight:bold}
+.darija-love{font-size:27px!important;text-align:center;margin-top:28px!important;color:#ff6fa8!important}

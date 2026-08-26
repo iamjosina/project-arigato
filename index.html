@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OUSSAMA.EXE // A PIXEL ADVENTURE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot" class="boot">
+  <div class="boot-box">
+    <div class="boot-title">OUSSAMA.EXE // PERSONAL SYSTEM</div>
+    <div class="boot-screen">
+      <pre>
+  ██████╗ ██╗   ██╗███████╗███████╗ █████╗ ███╗   ███╗ █████╗
+ ██╔═══██╗██║   ██║██╔════╝██╔════╝██╔══██╗████╗ ████║██╔══██╗
+ ██║   ██║██║   ██║███████╗███████╗███████║██╔████╔██║███████║
+ ██║   ██║██║   ██║╚════██║╚════██║██╔══██║██║╚██╔╝██║██╔══██║
+ ╚██████╔╝╚██████╔╝███████║███████║██║  ██║██║ ╚═╝ ██║██║  ██║
+  ╚═════╝  ╚═════╝ ╚══════╝╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚═╝  ╚═╝
+      </pre>
+      <p class="boot-line">loading pixels<span>...</span></p>
+      <p class="boot-line">loading memories<span>...</span></p>
+      <p class="boot-line">loading Python<span>...</span></p>
+      <p class="boot-line">checking laugh.exe<span>... 100%</span></p>
+      <button id="startBtn">▶ PRESS START</button>
+    </div>
+  </div>
+</div>
+
+<div id="login" class="modal hidden">
+  <div class="xp-window">
+    <div class="xp-title">🔐 Oussama_System.exe <span>— □ ×</span></div>
+    <div class="xp-body">
+      <div class="xp-icon">★</div>
+      <h2>ACCESS REQUIRED</h2>
+      <p>This system is restricted to one very specific person.</p>
+      <label>ACCESS CODE</label>
+      <div class="login-row"><input id="password" type="password" placeholder="secret..." autocomplete="off"><button id="loginBtn">OK</button></div>
+      <small id="loginMsg"></small>
+      <button class="text-btn" id="hintBtn">need a hint?</button>
+      <div id="hint" class="hint"></div><div class="tiny-clue">Psst... sometimes the simplest <b>thank you</b> is the answer. 🇯🇵</div>
+    </div>
+  </div>
+</div>
+
+<header class="topbar">
+  <div>OUSSAMA.EXE</div>
+  <nav>
+    <a href="#home">HOME</a><a href="#character">CHARACTER</a><a href="#inventory">INVENTORY</a>
+    <a href="#quest">QUEST</a><a href="#secrets">SECRETS</a><a href="#achievements">ACHIEVEMENTS</a>
+  </nav>
+  <div class="status">● ONLINE</div>
+</header>
+
+<main id="home">
+<section class="hero pixel-grid">
+  <div class="hero-copy">
+    <div class="quest-tag">MAIN QUEST // 001</div>
+    <h1>WELCOME,<br><span>OUSSA<span class="flicker">M</span>A.</span></h1>
+    <p>A tiny corner of the internet made for a very specific human: coder, gamer, DJ, football fan, professional laugher and certified softie.</p>
+    <div class="hero-actions">
+      <button class="pixel-btn pink" data-scroll="#character">START QUEST →</button>
+      <button class="pixel-btn ghost" id="colorMode">🌈 COLOR MODE</button>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="pixel-frame">
+      <img src="assets/oussama_pixel.jpg" alt="Pixel portrait">
+    </div>
+    <div class="sprite-label">
+      <b>PLAYER 01</b>
+      <span>CODE WIZARD // LV. ???</span>
+    </div>
+  </div>
+</section>
+
+<section id="character" class="section">
+  <div class="section-head"><span>LEVEL 01</span><h2>CHARACTER SELECT</h2></div>
+  <div class="character-grid">
+    <div class="character-card">
+      <img src="assets/oussama.jpg" alt="Oussama">
+      <div class="character-info">
+        <div class="rarity">★ LEGENDARY</div>
+        <h3>OUSSAMA</h3>
+        <p>Medical Informatics student, but this profile is definitely not about studying.</p>
+        <div class="stats">
+          <div><span>HUMOR</span><b>999</b></div>
+          <div><span>WARMTH</span><b>100%</b></div>
+          <div><span>CARE</span><b>MAX</b></div>
+          <div><span>OPTIMISM</span><b>∞</b></div>
+        </div>
+      </div>
+    </div>
+    <div class="class-card">
+      <div class="mini-title">CLASS</div>
+      <h3>CODE WIZARD</h3>
+      <p><b>Primary weapon:</b> Python 🐍</p>
+      <p><b>Secondary:</b> Java ☕ / C#</p>
+      <p><b>Passive skill:</b> laughs at the worst possible moment.</p>
+      <p><b>Rare trait:</b> stays warm-hearted even when everything gets serious.</p>
+      <div class="xp-bar"><span></span></div><small>XP: somehow still increasing</small>
+    </div>
+  </div>
+</section>
+
+<section id="inventory" class="section dark">
+  <div class="section-head"><span>LEVEL 02</span><h2>INVENTORY</h2></div><p class="muted inventory-intro">Some items are equipped. Some are just deeply important for no reason.</p>
+  <div class="inventory">
+    <article class="item legendary"><span class="item-icon">🐍</span><h3>PYTHON</h3><small>FAVORITE LANGUAGE // LEGENDARY</small></article>
+    <article class="item epic"><span class="item-icon">🪟</span><h3>WINDOWS XP</h3><small>RETRO POWER // LEGENDARY</small></article>
+    <article class="item rare"><span class="item-icon">💻</span><h3>WINDOWS 7</h3><small>CLASSIC MODE // EPIC</small></article>
+    <article class="item boss"><span class="item-icon">⚔️</span><h3>ELDEN RING</h3><small>DEATH IS PART OF THE QUEST</small></article>
+    <article class="item rare"><span class="item-icon">🎮</span><h3>LEAGUE</h3><small>FRIENDSHIP STRESS TEST</small></article>
+    <article class="item epic"><span class="item-icon">🏴‍☠️</span><h3>ONE PIECE</h3><small>VERY LONG SIDE QUEST</small></article>
+    <article class="item"><span class="item-icon">🎧</span><h3>HOUSE / MPH</h3><small>DJ MODE // EQUIPPED</small></article>
+    <article class="item"><span class="item-icon">⚽</span><h3>FOOTBALL</h3><small>PHYSICAL SIDE QUEST</small></article>
+    <article class="item football"><span class="item-icon">👑</span><h3>REAL MADRID</h3><small>LOYALTY // EQUIPPED</small></article>
+    <article class="item football"><span class="item-icon">🐐</span><h3>RONALDO</h3><small>LEGENDARY PLAYER</small></article>
+    <article class="item boss"><span class="item-icon">🌺</span><h3>MALENIA</h3><small>ELDEN RING // BOSS OBSESSION</small></article>
+    <article class="item rare"><span class="item-icon">❄️</span><h3>JON SNOW</h3><small>GAME OF THRONES // KING OF THE NORTH</small></article>
+    <article class="item legendary"><span class="item-icon">⚔️</span><h3>SHANKS</h3><small>ONE PIECE // RED-HAIRED LEGEND</small></article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><span>LEVEL 03</span><h2>RELATIONSHIP QUEST</h2></div>
+  <div class="quest-box">
+    <div class="quest-path">
+      <div class="node done"><span>01</span><b>ONLINE</b><small>connection found</small></div>
+      <div class="line"></div>
+      <div class="node done"><span>02</span><b>CLICK</b><small>something changed</small></div>
+      <div class="line"></div>
+      <div class="node active"><span>03</span><b>US</b><small>~ one month</small></div>
+    </div>
+    <div class="love-note">
+      <p class="green mono">> quest objective updated</p>
+      <h3>Make ordinary moments feel special.</h3>
+      <p>We met on a dating app I originally downloaded just for fun. Somehow, that little random decision led me to you — and on <b>08.08.26</b>, our story officially became an <span class="pink-text">US</span>.</p>
+      <p>My first thought was basically: <b>"How cute is he?"</b> — and why is he already laughing all the time? Also: <b>WOW, he replies FAST.</b> 😂</p><p>You made me a game. You made me a website. You keep trying to make my wishes happen. And you are loving, caring and warm-hearted in a way I appreciate more than I can properly put into words.</p>
+      <p class="quote">I love that you can be serious when it matters, but still find a way to make me laugh. ❤️</p>
+      <div class="nicknames">HBIBA · BEBE · MAUSI</div>
+      <div class="dating-card">
+        <span>RANDOM DOWNLOAD → UNEXPECTED PLOT TWIST</span>
+        <b>Dating app: 0% serious intention</b>
+        <b>Result: 100% worth it ❤️</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section achievements-section" id="achievements">
+  <div class="section-head"><span>ACHIEVEMENT ROOM</span><h2>UNLOCKED</h2></div>
+  <p class="muted">Some achievements are earned. Some are completely unnecessary.</p>
+  <div class="achievements-grid">
+    <article class="achievement" data-ach="python">
+      <div class="achievement-icon">🐍</div><div><h3>PYTHON MAIN</h3><p>Uses Python because apparently one language was not enough.</p><small>+100 XP // RARE</small></div>
+    </article>
+    <article class="achievement" data-ach="xp">
+      <div class="achievement-icon">🪟</div><div><h3>XP DEFENDER</h3><p>Knows that newer does not automatically mean better.</p><small>+150 XP // LEGENDARY</small></div>
+    </article>
+    <article class="achievement" data-ach="laugh">
+      <div class="achievement-icon">😂</div><div><h3>PROFESSIONAL LAUGHER</h3><p>Laughs during moments when normal humans would remain serious.</p><small>+999 XP // PASSIVE SKILL</small></div>
+    </article>
+    <article class="achievement" data-ach="fast">
+      <div class="achievement-icon">⚡</div><div><h3>INSTANT REPLY</h3><p>Replies suspiciously fast. First impression confirmed.</p><small>+80 XP // EPIC</small></div>
+    </article>
+    <article class="achievement" data-ach="cat">
+      <div class="achievement-icon">🐈</div><div><h3>CAT.exe</h3><p>Has survived the silent judgement of a legendary code reviewer.</p><small>+200 XP // SECRET</small></div>
+    </article>
+    <article class="achievement" data-ach="romance">
+      <div class="achievement-icon">❤️</div><div><h3>UNEXPECTED PLOT TWIST</h3><p>Downloaded a dating app for fun. Accidentally found someone special.</p><small>+∞ XP // STORY MODE</small></div>
+    </article>
+    <article class="achievement hidden-ach" data-ach="madrid">
+      <div class="achievement-icon">👑</div><div><h3>HALA MADRID</h3><p>The system has detected loyalty.</p><small>+90 XP // FOOTBALL</small></div>
+    </article>
+    <article class="achievement hidden-ach" data-ach="arigato">
+      <div class="achievement-icon">🙏</div><div><h3>ARIGATO</h3><p>You found the most suspiciously cringe password clue.</p><small>+50 XP // SECRET</small></div>
+    </article>
+  </div>
+  <div class="achievement-counter" id="achievementCounter">ACHIEVEMENTS DISCOVERED: 0 / 8</div>
+</section>
+
+<section class="section easter-section">
+  <div class="section-head"><span>???</span><h2>THINGS THAT SHOULD NOT EXIST</h2></div>
+  <div class="easter-grid">
+    <button id="dontClick">🚫 DO NOT CLICK</button>
+    <button id="xpButton">🪟 PRESS THE WINDOWS KEY</button>
+    <button id="konami">↑ ↑ ↓ ↓ ← → ← → B A</button>
+  </div>
+  <div id="easterOutput" class="easter-output">There is absolutely nothing suspicious here.</div>
+</section>
+
+<section class="section morocco-section">
+  <div class="section-head"><span>SECRET PROFILE</span><h2>ORIGIN DATA</h2></div>
+  <div class="morocco-card">
+    <div class="morocco-map">🇲🇦<span>KENITRA</span></div>
+    <div>
+      <div class="mini-title">HOME BASE</div>
+      <h3>KENITRA, MOROCCO</h3>
+      <p>A little piece of home belongs in the system too.</p>
+      <div class="food-item">🥧 <b>PASTILLA</b><small>FAVORITE FOOD // +50 HAPPINESS</small></div>
+      <p class="muted">Darija file: <span class="redacted">[ CLASSIFIED FOR OBVIOUS REASONS 😂 ]</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="quest" class="section pixel-grid">
+  <div class="section-head"><span>LEVEL 04</span><h2>SIDE QUESTS</h2></div>
+  <div class="sidequests">
+    <button data-inside="knife">🔪 THE KNIFE INCIDENT</button>
+    <button data-inside="come">👉 COME HERE</button>
+    <button data-inside="gawd">😩 OH MY GAWD</button>
+    <button data-inside="had">❓ WENN IHR MÜSSTET...</button>
+    <button data-inside="ari">🙏 ARIGATO</button>
+  </div>
+  <div id="insideOutput" class="inside-output">Choose a suspiciously specific quest.</div>
+
+  <div class="mini-game">
+    <div class="mini-title">BONUS MINI GAME</div>
+    <h3>Can you survive the Oussama Compatibility Test?</h3>
+    <div id="quiz">
+      <div class="q active" data-answer="python">
+        <b>1/3</b><p>Choose your weapon.</p>
+        <button data-v="python">🐍 Python</button><button data-v="java">☕ Java</button><button data-v="sword">⚔️ Sword</button>
+      </div>
+      <div class="q" data-answer="elden">
+        <b>2/3</b><p>You enter a boss arena. What happens?</p>
+        <button data-v="elden">I die beautifully.</button><button data-v="leave">I leave.</button><button data-v="cry">I cry.</button>
+      </div>
+      <div class="q" data-answer="xp">
+        <b>3/3</b><p>Superior operating system?</p>
+        <button data-v="xp">Windows XP 👑</button><button data-v="modern">Whatever is newest.</button><button data-v="linux">Linux, obviously.</button>
+      </div>
+      <div id="quizResult"></div>
+    </div>
+  </div>
+</section>
+
+<section id="secrets" class="section dark">
+  <div class="section-head"><span>LEVEL ???</span><h2>SECRET AREA</h2></div>
+  <p class="muted">Not everything on this website is supposed to be found. Some things are hidden for a reason. 🐾</p>
+  <div class="terminal">
+    <div class="terminal-top"><span>● ● ●</span> C:\OUSSAMA\CLASSIFIED</div>
+    <p>&gt; type a command</p>
+    <div class="terminal-row"><input id="command" placeholder="try: sudo find_secret"><button id="run">RUN</button></div>
+    <div id="terminalOutput"></div>
+  </div>
+
+  <div id="catSecret" class="cat-secret hidden">
+    <div class="secret-stamp">SECRET MEMORY // UNLOCKED</div>
+    <div class="cat-layout">
+      <div>
+        <img class="memory-photo" src="assets/oussama_cat.jpg" alt="Oussama and his old cat">
+      </div>
+      <div class="memory-copy">
+        <img class="cat-sprite" src="assets/cat_pixel.jpg" alt="Pixel cat">
+        <h3>THE LEGENDARY CAT</h3>
+        <p class="mono">status: permanently saved in memory</p>
+        <p>Some memories deserve their own hidden folder.</p>
+        <p class="quote">And this one definitely does. ❤️</p>
+      </div>
+    </div>
+    <div class="cat-laptop">
+      <img src="assets/cat_laptop.jpg" alt="The cat next to a laptop">
+      <div><b>CAT.exe</b><br><small>Occupation: code reviewer<br>Special ability: judging code silently<br>Rarity: legendary</small></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section final-section" id="final">
+  <div class="final-card">
+    <div class="secret-stamp">FINAL QUEST // FOR OUSSAMA</div>
+    <h2>YOU MADE IT.</h2>
+    <p class="muted">There is one last thing here, but it should come from the person who made this whole ridiculous website.</p>
+    <div class="personal-message">
+      <span class="message-file">PERSONAL_MESSAGE.EXE // OPENED</span>
+      <div class="message-text">
+        <p>My lovely baby.</p>
+        <p>I love you more than words can describe. You light up my whole life.</p>
+        <p>I will be forever thankful for everything you’ve done for me. I want to be with you forever.</p>
+        <p>You have the purest soul and the kindest heart.</p>
+        <p class="darija-love">كنبغيك ❤️</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>OUSSAMA.EXE // MADE WITH LOVE</span>
+  <span>🇲🇦 + 🐍 + 🪟 + 🎮 + ❤️</span>
+</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
